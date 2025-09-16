@@ -1,0 +1,5 @@
+opencv-python-headless==4.7.0.72
+torch==2.2.0
+aio_pika==7.3.1
+numpy
+# NOTE: YOLOv5/DeepSORT dependencies will be added by CV engineer when integrating models.

@@ -1,0 +1,5 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+aio_pika==7.3.1
+numpy
+# add stable-baselines3 / RL dependencies when training
